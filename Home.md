@@ -10,7 +10,7 @@ gatsby new gatsby-ts-docker https://github.com/gatsbyjs/gatsby-starter-blog
 cd gatsby-ts-docker
 ~~~
 
-### Typescript
+### Typescript化
 
 ~~~
 yarn add typescript -D
@@ -42,7 +42,7 @@ Typescript化:
 - [gatsby build: gatsby-types.ts            生成](/hdknr/gatsby-ts-docker/commit/d92ebf9ca7387cece61d499abd271cd535ef0b82)
 - [GraphQL: query names](/hdknr/gatsby-ts-docker/commit/eb15c2a249d069476a9a8ddcd6cc2e73be0fb7f3)
 
-## config の TypeScript化
+### config の TypeScript化
 
 - [.js -> .ts](/hdknr/gatsby-ts-docker/commit/e63a94ac661923bfa57d99a8867b2ff0cd15a52d)
 - [gatsby-node: .js ->            .ts](/hdknr/gatsby-ts-docker/commit/a61e7a28923a2a87483b51f84ecbc34b539ac370)
