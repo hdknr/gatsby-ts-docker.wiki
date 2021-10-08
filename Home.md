@@ -10,7 +10,7 @@ gatsby new gatsby-ts-docker https://github.com/gatsbyjs/gatsby-starter-blog
 cd gatsby-ts-docker
 ~~~
 
-### Typscript
+### Typescript
 
 ~~~
 yarn add typescript -D
@@ -41,6 +41,19 @@ Typescript化:
 - [index:js ->tsx](/hdknr/gatsby-ts-docker/commit/4a7df76836f90b48b58d372d951df75c4d58a47f)
 - [gatsby build: gatsby-types.ts            生成](/hdknr/gatsby-ts-docker/commit/d92ebf9ca7387cece61d499abd271cd535ef0b82)
 - [GraphQL: query names](/hdknr/gatsby-ts-docker/commit/eb15c2a249d069476a9a8ddcd6cc2e73be0fb7f3)
+
+## config の TypeScript化
+
+- [.js -> .ts](/hdknr/gatsby-ts-docker/commit/e63a94ac661923bfa57d99a8867b2ff0cd15a52d)
+- [gatsby-node: .js ->            .ts](/hdknr/gatsby-ts-docker/commit/a61e7a28923a2a87483b51f84ecbc34b539ac370)
+- [.js -> .tsx](/hdknr/gatsby-ts-docker/commit/5de91410cc2df236cba8ce729664ca75a7faf99c)
+- [単純に .js -> .tsx](/hdknr/gatsby-ts-docker/commit/994431831298fe787062b73fa6c63efeb385265d)
+- [yarn add -D esbuild](/hdknr/gatsby-ts-docker/commit/1d2d649cb7ab8577b799124c09476bbac57880df)
+- [.js ファイルのトランスパイル設定](/hdknr/gatsby-ts-docker/commit/c69563e816ab0376d681a19cface02620769b55f)
+- [gatsb y-config.ts:            GatsbyConfigで定義](/hdknr/gatsby-ts-docker/commit/bef9929c7477ade5d2cd272c2468d5f65c98dfcc)
+- [copy gatsby-config.js >            .ts](/hdknr/gatsby-ts-docker/commit/b9fccd50d015ae8d93a2336daf4f8e1f275107b6)
+- [gatsby-config.ts 追加](/hdknr/gatsby-ts-docker/commit/ca87d6bc766270ae2d11ed3ba5ce46260083d953)
+- [yarn add -D            esbuild-register](/hdknr/gatsby-ts-docker/commit/393a7c59651cc4ad397c1b6ae051c94434f48f7f)
 
 ## 資料
 
