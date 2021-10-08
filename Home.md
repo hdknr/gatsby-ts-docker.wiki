@@ -1,7 +1,8 @@
 ## Typescript化
 
-
-
+~~~bash
+npm install -g gatsby-cli yarn
+~~~
 
 
 ## 資料
