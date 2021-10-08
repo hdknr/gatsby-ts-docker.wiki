@@ -1,5 +1,8 @@
 ## Gatsby
 
+## gatsby-plugin-typegen
+
+- GraphQLの型生成
 
 ## esbuild
 
