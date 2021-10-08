@@ -29,7 +29,7 @@ yarn add gatsby-plugin-typegen
 
 Typescript化:
 
-- d92ebf9ca7387cece61d499abd271cd535ef0b82
+- https://github.com/hdknr/gatsby-ts-docker/commit/4a7df76836f90b48b58d372d951df75c4d58a47f
 
 ## 資料
 
