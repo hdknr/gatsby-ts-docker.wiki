@@ -1,6 +1,6 @@
 ## Typescript化
 
-初期化:
+### 初期化
 
 ~~~bash
 npm install -g gatsby-cli yarn
@@ -10,18 +10,21 @@ gatsby new gatsby-ts-docker https://github.com/gatsbyjs/gatsby-starter-blog
 cd gatsby-ts-docker
 ~~~
 
-Typscript:
+### Typscript
 
 ~~~
 yarn add typescript -D
 npx tsc --init
 ~~~
 
+
 gatsby-plugin-typegen:
 
 ~~~
 yarn add gatsby-plugin-typegen 
 ~~~
+
+- [tsconfig.json 設定](https://github.com/hdknr/gatsby-ts-docker/commit/06085a477c1701af459829995a4d3ac8287e1291)
 
 ## 資料
 
