@@ -1,5 +1,7 @@
 ## Typescript化
 
+初期化:
+
 ~~~bash
 npm install -g gatsby-cli yarn
 nodenv rehash
@@ -8,6 +10,18 @@ gatsby new gatsby-ts-docker https://github.com/gatsbyjs/gatsby-starter-blog
 cd gatsby-ts-docker
 ~~~
 
+Typscript:
+
+~~~
+yarn add typescript -D
+npx tsc --init
+~~~
+
+gatsby-plugin-typegen:
+
+~~~
+yarn add gatsby-plugin-typegen 
+~~~
 
 ## 資料
 
