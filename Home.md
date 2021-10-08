@@ -25,6 +25,7 @@ yarn add gatsby-plugin-typegen
 ~~~
 
 - [tsconfig.json 設定](https://github.com/hdknr/gatsby-ts-docker/commit/06085a477c1701af459829995a4d3ac8287e1291)
+- [package.json](https://github.com/hdknr/gatsby-ts-docker/commit/0eef451d229784d7d8d4d0357ada948c9cc2de71)
 
 Typescript化:
 
