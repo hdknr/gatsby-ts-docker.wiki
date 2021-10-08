@@ -10,7 +10,7 @@ gatsby new gatsby-ts-docker https://github.com/gatsbyjs/gatsby-starter-blog
 cd gatsby-ts-docker
 ~~~
 
-### Typescript化
+### コンポーネントのTypescript化
 
 ~~~
 yarn add typescript -D
