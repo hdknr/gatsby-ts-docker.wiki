@@ -4,6 +4,7 @@
 
 ## gatsby-plugin-typegen
 
+- https://github.com/cometkim/gatsby-plugin-typegen
 - GraphQLの型生成
 
 ## esbuild
