@@ -2,6 +2,10 @@
 
 ~~~bash
 npm install -g gatsby-cli yarn
+nodenv rehash
+gatsby options set package-manager yarn
+gatsby new gatsby-ts-docker https://github.com/gatsbyjs/gatsby-starter-blog
+cd gatsby-ts-docker
 ~~~
 
 
