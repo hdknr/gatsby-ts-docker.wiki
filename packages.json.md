@@ -1,4 +1,4 @@
-## Gatsby
+## gatsby-cli
 
 - [Gatsby](Gatsby)
 
