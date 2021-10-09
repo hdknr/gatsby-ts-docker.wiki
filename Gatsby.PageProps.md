@@ -1,71 +1,61 @@
 ~~~ts
 export type PageProps<
-  DataType = object,
-  PageContextType = object,
-  LocationState = WindowLocation["state"]
-> = {
-  /** The path for this current page */
-  path: string
-  /** The URI for the current page */
-  uri: string
-  /** An extended version of window.document which comes from @react/router */
-  location: WindowLocation<LocationState>
-  /** A way to handle programmatically controlling navigation */
-  navigate: NavigateFn
-  /** You can't get passed children as this is the root user-land component */
-  children: undefined
-  /** The URL parameters when the page has a `matchPath` */
-  params: Record<string, string>
-  /** Holds information about the build process for this component */
-  pageResources: {
-    component: React.Component
-    json: {
-      data: DataType
-      pageContext: PageContextType
-    }
-    page: {
-      componentChunkName: string
-      path: string
-      webpackCompilationHash: string
-      matchPath?: string
-    }
-  }
-  /**
-   * Data passed into the page via an exported GraphQL query. To set up this type
-   * you need to use [generics](https://www.typescriptlang.org/play/#example/generic-functions),
-   * see below for an example
-   *
-   * @example
-   *
-   * import {PageProps} from "gatsby"
-   *
-   * type IndexQueryProps = { downloadCount: number }
-   * type IndexPageProps = PageProps<IndexQueryProps>
-   *
-   * export default (props: IndexPageProps) => {
-   *   ..
-   *
-   */
-  data: DataType
-  /**
-   * A context object which is passed in during the creation of the page. Can be extended if you are using
-   * `createPage` yourself using generics:
-   *
-   * @example
-   *
-   * import {PageProps} from "gatsby"
-   *
-   * type IndexQueryProps = { downloadCount: number }
-   * type LocaleLookUpInfo = { translationStrings: any } & { langKey: string, slug: string }
-   * type IndexPageProps = PageProps<IndexQueryProps, LocaleLookUpInfo>
-   *
-   * export default (props: IndexPageProps) => {
-   *   ..
-   */
-  pageContext: PageContextType
-}
+    DataType = object,
+    PageContextType = object,
+    LocationState = WindowLocation["state"]
+    > = {
+        path: string                                // ページのパス
+        uri: string                                 // ページのURI
+        location: WindowLocation<LocationState>     // @reat/routeが渡す window.document 
+        navigate: NavigateFn                        // ナビゲーションコントローラー
+        children: undefined                         // ルートの user-land コンポーネント
+        params: Record<string, string>              // `matchPath` されたページの URL パラメータ
+        pageResources: {                            // コンポーネントんビルドプロセス情報
+            component: React.Component
+            json: {
+                data: DataType
+                pageContext: PageContextType
+            }
+            page: {
+                componentChunkName: string
+                path: string
+                webpackCompilationHash: string
+                matchPath?: string
+            }
+        }
+        /**
+         * GraphQLクエリで渡されたデータ
+         * [generics](https://www.typescriptlang.org/play/#example/generic-functions),
+         * 
+         * 例)
+         * 
+         * import {PageProps} from "gatsby"
+         *
+         * type IndexQueryProps = { downloadCount: number }
+         * type IndexPageProps = PageProps<IndexQueryProps>
+         *
+         * export default (props: IndexPageProps) => {
+         *   ..
+         *
+         */
+        data: DataType
 
-export interface PageRendererProps {
-  location: WindowLocation
-}
+
+        /**
+         * ページの作成中に渡されたコンテキスト。
+         * `createPage` をつかうとジェネリックスで拡張可能
+         * 
+         * 例)
+         *
+         * import {PageProps} from "gatsby"
+         *
+         * type IndexQueryProps = { downloadCount: number }
+         * type LocaleLookUpInfo = { translationStrings: any } & { langKey: string, slug: string }
+         * type IndexPageProps = PageProps<IndexQueryProps, LocaleLookUpInfo>
+         *
+         * export default (props: IndexPageProps) => {
+         *   ..
+         */
+        pageContext: PageContextType
+    }
 ~~~
