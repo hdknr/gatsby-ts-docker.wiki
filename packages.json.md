@@ -6,6 +6,11 @@
 
 - https://github.com/cometkim/gatsby-plugin-typegen
 - GraphQLの型生成
+- [Exported schemas in .ts files are not generated #50](https://github.com/cometkim/gatsby-plugin-typegen/issues/50)
+
+    ~~~ts
+    import "./src/__generated__/gatsby-types";
+    ~~~
 
 ## esbuild
 
